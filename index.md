@@ -15,17 +15,18 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 🧱 CMP2003 Labs
 
+ 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/NaciGokhanBasaran/NaciGokhanBasaran.github.io/tree/main/labs/data-structures-and-algorithms-c-lab-1-review-nacigokhanbasaran-main) |
-| 2 | Functions & Arrays | C++ functions working on arrays | — |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/NaciGokhanBasaran/NaciGokhanBasaran.github.io/tree/main/labs/data-structures-and-algorithms-c-lab-3-complexity-analysis-nacigokhanbasaran-main) |
-| 4 | Array List | A dynamic array list: insert, remove, search | — |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/NaciGokhanBasaran/NaciGokhanBasaran.github.io/tree/main/labs/data-structures-and-algorithms-c-lab-5-linked-list-nacigokhanbasaran-main) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/NaciGokhanBasaran/NaciGokhanBasaran.github.io/tree/main/labs/data-structures-and-algorithms-c-lab-6-array-ll-recursion-nacigokhanbasaran-main) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/NaciGokhanBasaran/NaciGokhanBasaran.github.io/tree/main/labs/data-structures-and-algorithms-c-lab-7-stacks-and-queues-nacigokhanbasaran-main) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/NaciGokhanBasaran/NaciGokhanBasaran.github.io/tree/main/labs/data-structures-and-algorithms-c-lab-8-searching-and-hashing-nacigokhanbasaran-main) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/NaciGokhanBasaran/NaciGokhanBasaran.github.io/tree/main/labs/data-structures-and-algorithms-c-lab-9-sorting-nacigokhanbasaran-main) |
+| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/ardakarabck/ardakarabck.github.io/tree/main/labs/lab01-git-introduction) |
+| 2 | Functions & Arrays | C++ functions working on arrays ||
+| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/ardakarabck/ardakarabck.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | A dynamic array list: insert, remove, search | |
+| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/ardakarabck/ardakarabck.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/ardakarabck/ardakarabck.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/ardakarabck/ardakarabck.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/ardakarabck/ardakarabck.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/ardakarabck/ardakarabck.github.io/tree/main/labs/lab09-sorting) |
 
 > Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
